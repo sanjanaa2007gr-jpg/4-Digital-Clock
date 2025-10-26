@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Digital Clock</title>
+<style>
+body{font-family:Arial;text-align:center;padding:50px;background:#f0f0f0;}
+#clock{font-size:3em;color:#e63a0b;letter-spacing:2px;transition:0.5s;}
+</style>
+</head>
+<body>
+<h2>Digital Clock</h2>
+<p id="clock"></p>
+<script>
+function show(){document.getElementById('clock').innerText=new Date().toLocaleTimeString();}
+setInterval(show,1000);
+show();
+</script>
+</body>
+</html>
